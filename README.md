@@ -26,4 +26,28 @@ All execution artifacts can be found in `./coverage`, if you want to remove thes
     <li>test: unit test files</li>
 </ul>
 
-'teste '...........llalalalalallalablablabla
+## Testes
+
+Os testes foram desenvolvidos utilizando Jest.
+
+###  Estratégia
+
+Cada método da classe `ContaBancaria` foi testado considerando:
+
+- Casos de sucesso
+- Casos de erro
+- Casos extremos (valores negativos, zero, limites)
+
+### Métodos testados
+
+- obterSaldo → retorna saldo atual
+- depositar → valida depósitos válidos e inválidos
+- sacar → considera saldo + limite
+- transferir → valida transferência entre contas
+- validarConta → garante integridade dos dados
+- resetarConta → restaura valores padrão
+
+### Como executar
+
+```bash
+npm test
